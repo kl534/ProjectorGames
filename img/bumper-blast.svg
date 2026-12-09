@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Bumper Blast's background: a purple candy-coloured night with soft clouds, bumpers and a floor of pockets. The
+       game draws the real world on its canvas over it; this is what shows before that is ready. Mid to dark colours,
+       so a light ball stands out. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1450"/>
+      <stop offset="1" stop-color="#6b2766"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <g fill="#ff9fd0" opacity="0.16">
+    <circle cx="260" cy="200" r="70"/><circle cx="340" cy="220" r="60"/><circle cx="190" cy="230" r="50"/>
+    <circle cx="1180" cy="150" r="70"/><circle cx="1260" cy="170" r="55"/><circle cx="1110" cy="180" r="50"/>
+  </g>
+  <g>
+    <circle cx="500" cy="375" r="60" fill="#ff4f9a"/>
+    <circle cx="750" cy="225" r="70" fill="#ffa23a"/>
+    <circle cx="750" cy="540" r="60" fill="#2fd0a8"/>
+    <circle cx="1000" cy="400" r="70" fill="#9a7bff"/>
+    <circle cx="1250" cy="325" r="60" fill="#ffcf2f"/>
+  </g>
+  <g fill="#7a2f78">
+    <rect x="0" y="820" width="200" height="80"/><rect x="400" y="820" width="200" height="80"/>
+    <rect x="800" y="820" width="200" height="80"/><rect x="1200" y="820" width="200" height="80"/>
+  </g>
+  <g fill="#5c2a7a">
+    <rect x="200" y="820" width="200" height="80"/><rect x="600" y="820" width="200" height="80"/>
+    <rect x="1000" y="820" width="200" height="80"/><rect x="1400" y="820" width="200" height="80"/>
+  </g>
+</svg>
